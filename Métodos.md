@@ -1,6 +1,6 @@
 #Métodos
 
-### setMaxTime(int)
+## ->setMaxTime(int)
 ** Recebe como parâmetro um inteiro equivalente em segundos
 Método utilizado para definir qual o tempo máximo de uma requisição (em segundos).
 
@@ -13,7 +13,7 @@ Ex:
 $mailfinder->setMaxTime(30);
 ```
 
-### validate(string)
+## ->validate(string)
 ** Recebe como parâmetro uma string equivalente ao email ao ser validado
 Método utilizado para validar um email
 ##### Retorno (stdClass)
