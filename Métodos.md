@@ -33,7 +33,7 @@ Método utilizado para validar um email
 
 > **role:** Indica se o email é administrativo
 
-> **disposable:**
+> **disposable:** Email "throw away". Email temporário.
 
 > **free:** Indica se o domínio é gratuito
 
