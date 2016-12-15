@@ -27,7 +27,7 @@ Com a chave de api criada e após instalar a biblioteca em seu sistema você dev
 ```php
 use Mailfinder\Api AS Mailfinder;
 $key = 'XXXXXXXXXXXXXXXXXXX'; // Aqui você cola a sua chave de api
-$mf = new Mailfinder('dcb7b87a71e9d77398d5f0a1a7cbf1a668cc2e041ce1abffd4f4dd4d829b8dab');
+$mf = new Mailfinder($key);
 ```
 Com isso sua classe já está pronta para o uso.
 
